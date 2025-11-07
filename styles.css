@@ -64,7 +64,27 @@ h1, h2, h3, h4, h5, h6 {
 
 .header {
     grid-area: header;
-    border: 2px solid red;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    grid-template-areas: "search profile"
+        "greeting links";
+}
+
+.header .search {
+    grid-area: search;
+}
+
+.header .profile {
+    grid-area: profile;
+}
+
+.header .greeting {
+    grid-area: greeting;
+}
+
+.header .links {
+    grid-area: links;
 }
 
 .sidebar {
