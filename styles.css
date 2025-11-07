@@ -59,6 +59,7 @@ h1, h2, h3, h4, h5, h6 {
     grid-template-rows: 1fr 1fr;
     grid-template-areas: "sidebar header"
         "sidebar main-content";
+    gap: 1rem;
     padding: 1rem;
 }
 
@@ -138,7 +139,21 @@ h1, h2, h3, h4, h5, h6 {
 
 .sidebar {
     grid-area: sidebar;
-    border: 2px solid green;
+    display: grid;
+    grid-template-rows: 0.5fr 1fr;
+    grid-template-areas: "branding"
+        "menu";
+    gap: 1rem;
+    background-color: #1680b2;
+    border-radius: 5px;
+}
+
+.sidebar .branding {
+    grid-area: branding;
+}
+
+.sidebar .nav {
+    grid-area: menu;
 }
 
 .main-content {
