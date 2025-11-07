@@ -91,10 +91,24 @@ h1, h2, h3, h4, h5, h6 {
     display: flex;
     justify-content: center;
     align-items: start;
+    gap: 1rem;
+}
+
+.profile img {
+
+}
+
+.profile .profile-info {
+    display: grid;
+    align-items: center;
+    line-height: 1.2rem;
 }
 
 .header .greeting {
     grid-area: greeting;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
 }
 
 .header .links {
