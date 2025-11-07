@@ -144,13 +144,23 @@ h1, h2, h3, h4, h5, h6 {
     grid-template-areas: "branding"
         "menu";
     gap: 1rem;
+    padding: 10px;
     background-color: #1680b2;
     border-radius: 5px;
 }
 
+.sidebar img {
+    width: 10%;
+}
+
 .sidebar .branding {
     grid-area: branding;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 0.5rem;
 }
+
 
 .sidebar .nav {
     grid-area: menu;
