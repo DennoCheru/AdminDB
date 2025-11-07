@@ -118,6 +118,22 @@ h1, h2, h3, h4, h5, h6 {
 
 .header .links {
     grid-area: links;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+    gap: 1rem;
+}
+
+.links button {
+    background-color: #38b1d2;
+    border: none;
+    border-radius: 5%;
+    cursor: pointer;
+    color: white;
+}
+
+.links button:hover {
+    background-color: #117fb3;
 }
 
 .sidebar {
