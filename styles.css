@@ -69,10 +69,21 @@ h1, h2, h3, h4, h5, h6 {
     grid-template-rows: 1fr 1fr;
     grid-template-areas: "search profile"
         "greeting links";
+    background-color: whitesmoke;
+    padding: 10px;
+    border-radius: 5px;
 }
 
 .header .search {
     grid-area: search;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.search input {
+    min-width: 80%;
 }
 
 .header .profile {
