@@ -62,6 +62,10 @@ h1, h2, h3, h4, h5, h6 {
     padding: 1rem;
 }
 
+.dashboard img {
+    width: 5%;
+}
+
 .header {
     grid-area: header;
     display: grid;
@@ -92,23 +96,24 @@ h1, h2, h3, h4, h5, h6 {
     justify-content: center;
     align-items: start;
     gap: 1rem;
-}
-
-.profile img {
-
-}
-
-.profile .profile-info {
-    display: grid;
-    align-items: center;
-    line-height: 1.2rem;
-}
+} 
 
 .header .greeting {
     grid-area: greeting;
     display: flex;
     justify-content: flex-start;
     align-items: center;
+    gap: 1rem;
+}
+
+.greeting img {
+    width: 10%;
+}
+
+.greeting .profile-info {
+    display: grid;
+    align-items: center;
+    line-height: 1.2rem;
 }
 
 .header .links {
