@@ -56,7 +56,7 @@ h1, h2, h3, h4, h5, h6 {
 .dashboard {
     display: grid;
     grid-template-columns: 0.5fr 2.5fr;
-    grid-template-rows: 1fr 1fr;
+    grid-template-rows: repeat(2, minmax(0.2fr, 1fr));
     grid-template-areas: "sidebar header"
         "sidebar main-content";
     gap: 1rem;
@@ -126,7 +126,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .links button {
-    background-color: #38b1d2;
+    background-color: #1680b2;
     border: none;
     border-radius: 5%;
     cursor: pointer;
@@ -134,7 +134,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .links button:hover {
-    background-color: #117fb3;
+    background-color: #035d87;
 }
 
 .sidebar {
@@ -182,5 +182,28 @@ h1, h2, h3, h4, h5, h6 {
 
 .main-content {
     grid-area: main-content;
-    border: 2px solid yellow;
+    display: grid;
+    grid-template-columns: 2fr 0.5fr;
+    background-color: gainsboro;
+}
+
+.main-content .projects {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: repeat(auto-fit, minmax(0, 1fr));
+    gap: 0.5rem;
+}
+
+.projects .card {
+    background-color: aliceblue;
+    border-radius: 5px;
+    border-left: 6px solid orange;
+    padding: 0.5rem;
+}
+
+.card div {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 1rem;
 }
