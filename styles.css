@@ -143,7 +143,7 @@ h1, h2, h3, h4, h5, h6 {
     grid-template-rows: 0.5fr 1fr;
     grid-template-areas: "branding"
         "menu";
-    gap: 1rem;
+    gap: 0.5rem;
     padding: 10px;
     background-color: #1680b2;
     border-radius: 5px;
@@ -164,6 +164,20 @@ h1, h2, h3, h4, h5, h6 {
 
 .sidebar .nav {
     grid-area: menu;
+    display: grid;
+    grid-template-rows: 0.5fr 0.5fr;
+    gap: 1rem;
+}
+
+.nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav ul li {
+    display: flex;
+    gap: 0.5rem;
 }
 
 .main-content {
