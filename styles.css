@@ -140,7 +140,7 @@ h1, h2, h3, h4, h5, h6 {
 .sidebar {
     grid-area: sidebar;
     display: grid;
-    grid-template-rows: 0.5fr 1fr;
+    grid-template-rows: 0.1fr 1fr;
     grid-template-areas: "branding"
         "menu";
     gap: 0.5rem;
@@ -165,7 +165,7 @@ h1, h2, h3, h4, h5, h6 {
 .sidebar .nav {
     grid-area: menu;
     display: grid;
-    grid-template-rows: 0.5fr 0.5fr;
+    grid-template-rows: 0.2fr 0.2fr;
     gap: 1rem;
 }
 
@@ -185,9 +185,11 @@ h1, h2, h3, h4, h5, h6 {
     display: grid;
     grid-template-columns: 2fr 0.5fr;
     background-color: gainsboro;
+    padding: 10px;
+    border-radius: 5px;
 }
 
-.main-content .projects {
+.main-content .projects > div {
     display: grid;
     grid-template-columns: 1fr 1fr;
     grid-template-rows: repeat(auto-fit, minmax(0, 1fr));
